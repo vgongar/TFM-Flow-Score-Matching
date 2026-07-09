@@ -1,0 +1,27 @@
+# Ignorar el entorno virtual de Python (¡muy importante!)
+.venv/
+venv/
+ENV/
+
+# Ignorar la carpeta de resultados que mencionas
+resultados_experimento_2/
+
+# Ignorar todos los archivos de imagen y datos
+*.png
+*.jpg
+*.jpeg
+*.csv
+*.DS_Store
+
+# --- EXCEPCIÓN PARA LOS MODELOS ---
+# Si tus modelos están en la raíz o carpetas y terminan en .pth, .pt, o .h5
+# Al no listarlos arriba, Git los incluirá por defecto. 
+# Pero por seguridad, nos aseguramos de que no se ignoren:
+!*.pth
+!*.pt
+!*.pkl
+
+# Ignorar archivos temporales del sistema y de Jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
